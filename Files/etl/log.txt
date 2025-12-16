@@ -1,0 +1,10 @@
+2025-12-15 15:50:55,610 - INFO - 📥 EXTRACTING: Connecting to Google Sheets...
+2025-12-15 15:50:57,470 - INFO - ✅ Extracted 10 rows from 'Registration_data'.
+2025-12-15 15:50:57,473 - INFO - 🔄 TRANSFORMING: Cleaning data...
+2025-12-15 15:50:57,481 - WARNING - Removed 1 duplicate rows.
+2025-12-15 15:50:57,486 - INFO - 🚀 LOADING: Inserting into Database...
+2025-12-15 15:50:59,506 - INFO -    - Departments updated.
+2025-12-15 15:50:59,956 - INFO -    - Courses updated.
+2025-12-15 15:51:00,187 - INFO -    - Students updated.
+2025-12-15 15:51:00,951 - INFO -    - Enrollments updated.
+2025-12-15 15:51:01,237 - INFO - ✅ SUCCESS: ETL Pipeline finished. Data is live in NeonDB.
